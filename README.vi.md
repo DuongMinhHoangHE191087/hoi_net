@@ -182,7 +182,7 @@ Tất cả route nằm dưới `app/api/`. Một vài route tiêu biểu:
 
 ## 👥 Đóng góp (theo lịch sử git)
 
-Repo có 54 commit: 40 từ tài khoản Nguyễn Thị Thùy Linh, 6 từ tài khoản của chủ repo, 8 commit mang tên tác giả Claude. Số liệu lấy từ `git log`, không phản ánh khối lượng công việc.
+GitHub ghi 46 trong 54 commit cho tài khoản chủ repo, 8 commit mang tên tác giả Claude và được gộp qua pull request. Số commit không phản ánh khối lượng công việc.
 
 ## 📄 License
 

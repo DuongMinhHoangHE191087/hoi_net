@@ -61,7 +61,7 @@ Vercel: push to GitHub, import the project, set the environment variables, deplo
 
 ## Contributors (from git history)
 
-54 commits: 40 from a teammate's account (Nguyen Thi Thuy Linh), 6 from the repo owner's accounts, 8 authored under the name Claude. Counts come from `git log` and do not measure effort.
+GitHub credits 46 of the 54 commits to the repo owner's account and 8 to commits authored under the name Claude, merged through pull requests. Counts do not measure effort.
 
 ## License
 
